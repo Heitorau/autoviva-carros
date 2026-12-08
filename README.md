@@ -1,4 +1,4 @@
-# AutoViva
+﻿# AutoViva
 
 Vitrine responsiva para anúncios de automóveis. Permite cadastrar modelo, foto, preço, detalhes e WhatsApp e gerar um contato direto para cada anúncio.
 
